@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Event Registration - TechFest 2026</title>
+</head>
+<body>
+
+    <h1>TechFest 2026 – Online Event Registration</h1>
+    <p>
+        Welcome to <strong>TechFest 2026</strong>, the annual technical and cultural festival of Rungta International Skills University. 
+        Participate in exciting coding challenges, robotics competitions, and design hackathons to showcase your skills and win exciting prizes. 
+        Please fill out the form below to register for the event.
+    </p>
+
+    <hr>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend><strong>Participant Details</strong></legend>
+
+            <p>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            </p>
+
+            <p>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+            </p>
+
+            <p>
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+            </p>
+
+            <p>
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required>
+            </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><strong>Event Selection</strong></legend>
+
+            <p>
+                <label for="category">Select Event Category:</label><br>
+                <select id="category" name="category" required>
+                    <option value="">-- Choose a Category --</option>
+                    <option value="hackathon">24-Hour Web Hackathon</option>
+                    <option value="coding">Competitive Coding</option>
+                    <option value="robotics">Robo Race</option>
+                    <option value="quiz">Technical Quiz</option>
+                    <option value="gaming">E-Sports Tournament</option>
+                </select>
+            </p>
+
+            <p>
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I accept the event terms and conditions.</label>
+            </p>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Reset Form</button>
+    </form>
+
+</body>
+</html>
